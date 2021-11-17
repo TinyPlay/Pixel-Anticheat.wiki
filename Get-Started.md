@@ -33,3 +33,34 @@ Keep in mind that trusting the client to work with data is always a risk, and no
 1. Download [Pixel Anti-Cheat Latest Release here](https://github.com/TinyPlay/Pixel-Anticheat/releases).
 2. Install **pixel-anticheat.unitypackage** from **Pixel-Anticheat/Packages/** folder.
 3. Open **ExampleScene** and learn how it works.
+
+## Anti-Cheat Basic Usage
+In order to start working with automatic detection modules, you must initialize them.
+
+**The initialization is done as follows:**
+
+```csharp
+AntiCheat.Instance().AddDetector<MemoryHackDetector>().InitializeAllDetectors();
+```
+
+
+**You can also initialize all modules at once:**
+
+```csharp
+AntiCheat.Instance()
+    .AddDetector<MemoryHackDetector>()
+    .AddDetector<InjectionDetector>()
+    .AddDetector<SpeedHackDetector>()
+    .AddDetector<WallHackDetector>()
+    .AddDetector<TeleportDetector>()
+    .AddDetector<TimeHackDetector>()
+    .InitializeAllDetectors();
+```
+
+**Don't forget that some modules have parameters:**
+
+```csharp
+AntiCheat.Instance().AddDetector<SpeedHackDetector>(new SpeedhackDetectorConfig(){
+    coolDown = 30
+}).InitializeAllDetectors();
+```
