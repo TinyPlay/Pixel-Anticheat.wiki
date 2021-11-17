@@ -1,0 +1,1 @@
+Copyright (C) 2021 TinyPlay, Inc. Developed for Pixel Incubator.
