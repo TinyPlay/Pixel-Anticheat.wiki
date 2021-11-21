@@ -12,12 +12,12 @@
 * Secured Prefs (Docs in progress)
 
 **Encryption Classes:**
-* AES (Docs in progress)
-* RSA (Docs in progress)
-* SHA (Docs in progress)
-* MD5 (Docs in progress)
-* Base64 (Docs in progress)
-* xxHash (Docs in progress)
+* [AES](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Encryption-and-Hash-Classes#for-aes-class)
+* [RSA](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Encryption-and-Hash-Classes#for-rsa-class)
+* [SHA](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Encryption-and-Hash-Classes#for-sha-class)
+* [MD5](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Encryption-and-Hash-Classes#for-md5-class)
+* [Base64](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Encryption-and-Hash-Classes#for-base64-class)
+* [xxHash](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Encryption-and-Hash-Classes#for-xxhash-class)
 
 ## Download Latest Release
 Don't forget to install latest Pixel Anti-Cheat Release:<br/>
