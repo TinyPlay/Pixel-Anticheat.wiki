@@ -1,3 +1,9 @@
+## Navigation
+* [Home](https://github.com/TinyPlay/Pixel-Anticheat/wiki)
+* [Get Started](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Get-Started)
+* [Installation](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Get-Started#installation)
+* [Detectors API](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Detectors-API)
+
 ## Download Latest Release
 Don't forget to install latest Pixel Anti-Cheat Release:<br/>
 https://github.com/TinyPlay/Pixel-Anticheat/releases
