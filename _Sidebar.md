@@ -3,6 +3,7 @@
 * [Get Started](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Get-Started)
 * [Installation](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Get-Started#installation)
 * [Detectors API](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Detectors-API)
+* [Secured Types](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Secured-Types)
 
 ## Download Latest Release
 Don't forget to install latest Pixel Anti-Cheat Release:<br/>
