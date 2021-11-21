@@ -36,6 +36,16 @@ SecuredFloat myFloat = 24f;
 Debug.Log(myFloat.GetEncrypted());
 ```
 
+## Change Security Keys
+To setup custom security keys you can use **AntiCheat.Instance()**:
+```csharp
+AntiCheat.Instance().SetupSecuredTypesKeys(new SecuredTypesEncryptionKeys(){
+    boolKey = 25,
+    stringKey = "AS*dgbaSD"
+    // etc.
+});
+```
+
 ## Memory Hack Detection
 To use Memory Hack Detection with SecuredTypes - please, use **MemoryHackDetector** class:
 https://github.com/TinyPlay/Pixel-Anticheat/wiki/Detectors-API#memory-hack-detector
