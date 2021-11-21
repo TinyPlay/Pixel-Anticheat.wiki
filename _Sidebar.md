@@ -9,7 +9,7 @@
 **Additional Classes and Types:**
 * [Network Time Reference](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Network-Time-Class-Reference)
 * [Secured Files](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Secured-Files)
-* Secured Prefs (Docs in progress)
+* [Secured Prefs](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Secured-Prefs)
 
 **Encryption Classes:**
 * [AES](https://github.com/TinyPlay/Pixel-Anticheat/wiki/Encryption-and-Hash-Classes#for-aes-class)
